@@ -1,4 +1,4 @@
-# Hi, I'm el-j
+# Hi, I'm 巳し-亅 [el-j]
 
 I build open-source developer tools, AI orchestration software, and creative applications with Go, Rust, and TypeScript.
 
