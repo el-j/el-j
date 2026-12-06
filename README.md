@@ -9,4 +9,4 @@ I build open-source developer tools, AI orchestration software, and creative app
 - [RunZero](https://github.com/el-j/run-zero) - Tools for running GitHub Actions on your own infrastructure.
 - [Agency Agents SDK](https://github.com/el-j/agency-agents-sdk) - A TypeScript SDK, CLI, and GitHub Action for multi-agent workflows.
 
-Find more of my work at [fabianalthaus.de](https://fabianalthaus.de).
+Find more of my work at [fabianalthaus.de](https://fabianalthaus.de) and in my nerd page [el-j.github.io](https://el-j.github.io)
